@@ -209,6 +209,8 @@
       padding: 9px 14px; border-radius: 8px; font-size: 12px; z-index: 1200; display: none; box-shadow: 0 10px 25px rgba(0,0,0,.2);
     }
   </style>
+  <link rel="stylesheet" href="https://ui.rohan.run.place/run-ui-loader.css?v=20261219">
+  <script src="https://ui.rohan.run.place/run-ui-loader.js?v=20261219" defer></script>
 </head>
 <body>
   <header class="rui-navbar rui-navbar-brand">
@@ -247,8 +249,8 @@
   </header>
 
   <main class="dbx-wrap">
-    <section class="dbx-kpis" id="kpiGrid"></section>
-    <section class="dbx-nodes-grid" id="nodesBar"></section>
+    <section class="dbx-kpis" id="kpiGrid" aria-busy="true"><div class="rui-skel rui-skel-card"></div><div class="rui-skel rui-skel-card"></div><div class="rui-skel rui-skel-card"></div><div class="rui-skel rui-skel-card"></div><div class="rui-skel rui-skel-card"></div></section>
+    <section class="dbx-nodes-grid" id="nodesBar" aria-busy="true"><div class="rui-skel rui-skel-pill"></div><div class="rui-skel rui-skel-pill"></div><div class="rui-skel rui-skel-pill"></div></section>
 
     <div class="dbx-shell">
       <aside class="rui-sidebar">
@@ -336,7 +338,14 @@
                   <th>Actions</th>
                 </tr>
               </thead>
-              <tbody id="catalogBody"></tbody>
+              <tbody id="catalogBody" aria-busy="true">
+                <tr aria-hidden="true"><td><div class="rui-skel"></div></td><td><div class="rui-skel"></div></td><td><div class="rui-skel"></div></td><td><div class="rui-skel"></div></td><td><div class="rui-skel"></div></td><td><div class="rui-skel"></div></td><td><div class="rui-skel"></div></td><td><div class="rui-skel"></div></td><td><div class="rui-skel"></div></td></tr>
+                <tr aria-hidden="true"><td><div class="rui-skel"></div></td><td><div class="rui-skel"></div></td><td><div class="rui-skel"></div></td><td><div class="rui-skel"></div></td><td><div class="rui-skel"></div></td><td><div class="rui-skel"></div></td><td><div class="rui-skel"></div></td><td><div class="rui-skel"></div></td><td><div class="rui-skel"></div></td></tr>
+                <tr aria-hidden="true"><td><div class="rui-skel"></div></td><td><div class="rui-skel"></div></td><td><div class="rui-skel"></div></td><td><div class="rui-skel"></div></td><td><div class="rui-skel"></div></td><td><div class="rui-skel"></div></td><td><div class="rui-skel"></div></td><td><div class="rui-skel"></div></td><td><div class="rui-skel"></div></td></tr>
+                <tr aria-hidden="true"><td><div class="rui-skel"></div></td><td><div class="rui-skel"></div></td><td><div class="rui-skel"></div></td><td><div class="rui-skel"></div></td><td><div class="rui-skel"></div></td><td><div class="rui-skel"></div></td><td><div class="rui-skel"></div></td><td><div class="rui-skel"></div></td><td><div class="rui-skel"></div></td></tr>
+                <tr aria-hidden="true"><td><div class="rui-skel"></div></td><td><div class="rui-skel"></div></td><td><div class="rui-skel"></div></td><td><div class="rui-skel"></div></td><td><div class="rui-skel"></div></td><td><div class="rui-skel"></div></td><td><div class="rui-skel"></div></td><td><div class="rui-skel"></div></td><td><div class="rui-skel"></div></td></tr>
+                <tr aria-hidden="true"><td><div class="rui-skel"></div></td><td><div class="rui-skel"></div></td><td><div class="rui-skel"></div></td><td><div class="rui-skel"></div></td><td><div class="rui-skel"></div></td><td><div class="rui-skel"></div></td><td><div class="rui-skel"></div></td><td><div class="rui-skel"></div></td><td><div class="rui-skel"></div></td></tr>
+              </tbody>
             </table>
           </div>
           <div class="dbx-pager" id="catalogPager"></div>
