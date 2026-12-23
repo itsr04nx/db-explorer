@@ -4,8 +4,9 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Firm DB Explorer — Rohan Run Place</title>
-  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-  <link rel="alternate icon" href="/favicon.ico" />
+  <link rel="icon" type="image/png" sizes="32x32" href="https://ui.rohan.run.place/brand/assets/db/favicon-32.png">
+  <link rel="icon" type="image/x-icon" href="https://ui.rohan.run.place/brand/assets/db/favicon.ico">
+  <link rel="apple-touch-icon" sizes="180x180" href="https://ui.rohan.run.place/brand/assets/db/apple-touch-icon.png">
   <link rel="stylesheet" href="https://ui.rohan.run.place/run-ui.css?v=20261221_global" />
   <script>(function(){try{var c=document.cookie,s=c.indexOf("rui_theme=dark")!==-1?"dark":c.indexOf("rui_theme=light")!==-1?"light":localStorage.getItem("rui-theme"),t=(s==="dark"||s==="light")?s:(window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light");document.documentElement.setAttribute("data-theme",t);}catch(e){}})();</script>
   <script src="https://ui.rohan.run.place/run-ui.js?v=20261221_global" defer></script>
@@ -234,7 +235,7 @@
   <header class="rui-navbar rui-navbar-brand">
     <a class="rui-brand" href="/">
       <div class="rui-brand-logo" style="background:rgba(255,255,255,0.16);padding:4px">
-        <img src="/favicon.svg" width="26" height="26" alt="DB Explorer" style="display:block" />
+        <img src="https://ui.rohan.run.place/brand/assets/db/icon-128.png" width="26" height="26" alt="DB Explorer" style="display:block" />
       </div>
       <div>
         <h1 class="rui-brand-title">Firm DB Explorer</h1>
@@ -250,12 +251,12 @@
       <button class="rui-icon-btn rui-icon-btn-nav" onclick="rescanCluster()" id="scanBtn" title="Re-Scan Cluster (a1, micro-1, micro-2)" aria-label="Re-Scan Cluster">
         <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="23 4 23 10 17 10"/><polyline points="1 20 1 14 7 14"/><path d="M3.51 9a9 9 0 0 1 14.85-3.36L23 10M1 14l4.64 4.36A9 9 0 0 0 20.49 15"/></svg>
       </button>
-      <a class="dbx-nav-svc" href="https://ai.rohan.run.place/" target="_blank" title="Firm AI Gateway"><img src="/icons/ai-gateway.svg" alt="AI Gateway" /></a>
-      <a class="dbx-nav-svc" href="https://paperclip.rohan.run.place/" target="_blank" title="Paperclip Orchestrator"><img src="/icons/paperclip.svg" alt="Paperclip" /></a>
-      <a class="dbx-nav-svc" href="https://jobs.rohan.run.place/" target="_blank" title="Scheduled Jobs &amp; Audit"><img src="/icons/jobs.svg" alt="Jobs" /></a>
-      <a class="dbx-nav-svc" href="https://incidents.rohan.run.place/" target="_blank" title="Incident Viewer"><img src="/icons/incidents.svg" alt="Incidents" /></a>
-      <a class="dbx-nav-svc" href="https://status.rohan.run.place/" target="_blank" title="System Status"><img src="/icons/status.svg" alt="Status" /></a>
-      <a class="dbx-nav-svc" href="https://auth.rohan.run.place/" target="_blank" title="Authelia Portal"><img src="/icons/myapps.svg" alt="Portal" /></a>
+      <a class="dbx-nav-svc" href="https://ai.rohan.run.place/" target="_blank" title="Firm AI Gateway"><img src="https://ui.rohan.run.place/brand/assets/ai-gateway/icon-128.png" alt="AI Gateway" /></a>
+      <a class="dbx-nav-svc" href="https://paperclip.rohan.run.place/" target="_blank" title="Paperclip Orchestrator"><img src="https://ui.rohan.run.place/brand/assets/paperclip/icon-128.png" alt="Paperclip" /></a>
+      <a class="dbx-nav-svc" href="https://jobs.rohan.run.place/" target="_blank" title="Scheduled Jobs &amp; Audit"><img src="https://ui.rohan.run.place/brand/assets/jobs/icon-128.png" alt="Jobs" /></a>
+      <a class="dbx-nav-svc" href="https://incidents.rohan.run.place/" target="_blank" title="Incident Viewer"><img src="https://ui.rohan.run.place/brand/assets/incidents/icon-128.png" alt="Incidents" /></a>
+      <a class="dbx-nav-svc" href="https://status.rohan.run.place/" target="_blank" title="System Status"><img src="https://ui.rohan.run.place/brand/assets/status/icon-128.png" alt="Status" /></a>
+      <a class="dbx-nav-svc" href="https://auth.rohan.run.place/" target="_blank" title="Authelia Portal"><img src="https://ui.rohan.run.place/brand/assets/myapps/icon-128.png" alt="Portal" /></a>
       <a class="rui-user-badge" id="userBadge" href="https://auth.rohan.run.place/whoami" style="text-decoration:none">
         <img class="dbx-avatar-img" id="hdrAvatar" src="/api/avatar/local-admin" alt="Avatar" />
         <div>
@@ -274,7 +275,7 @@
       <aside class="rui-sidebar">
         <div class="rui-sidebar-title">Control Plane</div>
         <button class="dbx-side-link active" id="nav-catalog" onclick="switchTopTab('catalog')">
-          <img class="dbx-side-ico" src="/favicon.svg" alt="" /> Databases &amp; Services
+          <img class="dbx-side-ico" src="https://ui.rohan.run.place/brand/assets/db/icon-128.png" alt="" /> Databases &amp; Services
         </button>
         <button class="dbx-side-link" id="nav-backups" onclick="switchTopTab('backups')">
           <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
@@ -286,21 +287,21 @@
         </button>
 
         <div class="rui-sidebar-title" style="margin-top:14px">Filter by Node</div>
-        <button class="dbx-side-link" onclick="filterByNode('')"><img class="dbx-side-ico" src="/icons/internal.svg" alt="" /> All Cluster Nodes</button>
+        <button class="dbx-side-link" onclick="filterByNode('')"><img class="dbx-side-ico" src="https://ui.rohan.run.place/brand/assets/internal/icon-128.png" alt="" /> All Cluster Nodes</button>
         <button class="dbx-side-link" onclick="filterByNode('a1')"><img class="dbx-side-ico" src="/icons/server-arm.svg" alt="" /> a1 (a1-agent)</button>
         <button class="dbx-side-link" onclick="filterByNode('micro-1')"><img class="dbx-side-ico" src="/icons/server-x86.svg" alt="" /> micro-1</button>
         <button class="dbx-side-link" onclick="filterByNode('micro-2')"><img class="dbx-side-ico" src="/icons/server-x86.svg" alt="" /> micro-2</button>
 
         <div class="rui-sidebar-title" style="margin-top:14px">Firm Services</div>
-        <a class="dbx-side-link" href="https://ai.rohan.run.place/" target="_blank"><img class="dbx-side-ico" src="/icons/ai-gateway.svg" alt="" /> Firm AI Gateway</a>
-        <a class="dbx-side-link" href="https://paperclip.rohan.run.place/" target="_blank"><img class="dbx-side-ico" src="/icons/paperclip.svg" alt="" /> Paperclip Agents</a>
-        <a class="dbx-side-link" href="https://jobs.rohan.run.place/" target="_blank"><img class="dbx-side-ico" src="/icons/jobs.svg" alt="" /> Scheduled Jobs</a>
-        <a class="dbx-side-link" href="https://status.rohan.run.place/" target="_blank"><img class="dbx-side-ico" src="/icons/status.svg" alt="" /> System Status</a>
-        <a class="dbx-side-link" href="https://user.rohan.run.place/" target="_blank"><img class="dbx-side-ico" src="/icons/lldap.svg" alt="" /> LLDAP Directory</a>
+        <a class="dbx-side-link" href="https://ai.rohan.run.place/" target="_blank"><img class="dbx-side-ico" src="https://ui.rohan.run.place/brand/assets/ai-gateway/icon-128.png" alt="" /> Firm AI Gateway</a>
+        <a class="dbx-side-link" href="https://paperclip.rohan.run.place/" target="_blank"><img class="dbx-side-ico" src="https://ui.rohan.run.place/brand/assets/paperclip/icon-128.png" alt="" /> Paperclip Agents</a>
+        <a class="dbx-side-link" href="https://jobs.rohan.run.place/" target="_blank"><img class="dbx-side-ico" src="https://ui.rohan.run.place/brand/assets/jobs/icon-128.png" alt="" /> Scheduled Jobs</a>
+        <a class="dbx-side-link" href="https://status.rohan.run.place/" target="_blank"><img class="dbx-side-ico" src="https://ui.rohan.run.place/brand/assets/status/icon-128.png" alt="" /> System Status</a>
+        <a class="dbx-side-link" href="https://user.rohan.run.place/" target="_blank"><img class="dbx-side-ico" src="https://ui.rohan.run.place/brand/assets/user/icon-128.png" alt="" /> LLDAP Directory</a>
         <a class="dbx-side-link" href="https://portainer.rohan.run.place/" target="_blank"><img class="dbx-side-ico" src="/icons/portainer.svg" alt="" /> Portainer CE</a>
-        <a class="dbx-side-link" href="https://mail.rohan.run.place/" target="_blank"><img class="dbx-side-ico" src="/icons/snappymail.svg" alt="" /> Webmail</a>
-        <a class="dbx-side-link" href="https://mailpit.rohan.run.place/" target="_blank"><img class="dbx-side-ico" src="/icons/mailpit.svg" alt="" /> Mailpit</a>
-        <a class="dbx-side-link" href="https://koel.rohan.run.place/" target="_blank"><img class="dbx-side-ico" src="/icons/koel.svg" alt="" /> Koel Music</a>
+        <a class="dbx-side-link" href="https://mail.rohan.run.place/" target="_blank"><img class="dbx-side-ico" src="https://ui.rohan.run.place/brand/assets/mail/icon-128.png" alt="" /> Webmail</a>
+        <a class="dbx-side-link" href="https://mailpit.rohan.run.place/" target="_blank"><img class="dbx-side-ico" src="https://ui.rohan.run.place/brand/assets/mailpit/icon-128.png" alt="" /> Mailpit</a>
+        <a class="dbx-side-link" href="https://koel.rohan.run.place/" target="_blank"><img class="dbx-side-ico" src="https://ui.rohan.run.place/brand/assets/koel/icon-128.png" alt="" /> Koel Music</a>
       </aside>
 
       <div style="min-width:0">
@@ -465,7 +466,7 @@
     <div class="rui-modal dbx-modal-lg" role="dialog" aria-modal="true" aria-labelledby="wbTitle">
       <div class="dbx-modal-head">
         <div style="display:flex;align-items:center;gap:12px;min-width:0">
-          <img id="wbIcon" class="svc-icon" src="/favicon.svg" alt="" />
+          <img id="wbIcon" class="svc-icon" src="https://ui.rohan.run.place/brand/assets/db/icon-128.png" alt="" />
           <div style="min-width:0">
             <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap">
               <strong id="wbTitle" style="font-size:15.5px">Database</strong>
@@ -530,30 +531,30 @@
     let savedQueries = [];
 
     const SVC_ICONS = {
-      'paperclip': '/icons/paperclip.svg',
-      'uptime-kuma': '/icons/status.svg',
-      'lldap': '/icons/lldap.svg',
-      'authelia': '/icons/internal.svg',
-      'authelia-redis': '/icons/metrics.svg',
+      'paperclip': 'https://ui.rohan.run.place/brand/assets/paperclip/icon-128.png',
+      'uptime-kuma': 'https://ui.rohan.run.place/brand/assets/status/icon-128.png',
+      'lldap': 'https://ui.rohan.run.place/brand/assets/user/icon-128.png',
+      'authelia': 'https://ui.rohan.run.place/brand/assets/internal/icon-128.png',
+      'authelia-redis': 'https://ui.rohan.run.place/brand/assets/metrics/icon-128.png',
       'portainer': '/icons/portainer.svg',
-      'snappymail': '/icons/snappymail.svg',
-      'adguard': '/icons/firewall.svg',
-      'browser-gateway': '/icons/browser.svg',
-      'ff-rohan': '/icons/browser.svg',
-      'ffmob': '/icons/browser.svg',
-      'homelab-jobs': '/icons/jobs.svg',
+      'snappymail': 'https://ui.rohan.run.place/brand/assets/mail/icon-128.png',
+      'adguard': 'https://ui.rohan.run.place/brand/assets/firewall/icon-128.png',
+      'browser-gateway': 'https://ui.rohan.run.place/brand/assets/browser/icon-128.png',
+      'ff-rohan': 'https://ui.rohan.run.place/brand/assets/browser/icon-128.png',
+      'ffmob': 'https://ui.rohan.run.place/brand/assets/browser/icon-128.png',
+      'homelab-jobs': 'https://ui.rohan.run.place/brand/assets/jobs/icon-128.png',
       'homelab-db-explorer': '/favicon.svg',
-      'homelab-agent-mail-bridge': '/icons/snappymail.svg',
-      'ai-gateway': '/icons/ai-gateway.svg',
-      'ai-gateway-ai-gateway': '/icons/ai-gateway.svg',
-      'mailpit': '/icons/mailpit.svg',
-      'mailpit-legacy-a1': '/icons/mailpit.svg',
-      'koel': '/icons/koel.svg',
+      'homelab-agent-mail-bridge': 'https://ui.rohan.run.place/brand/assets/mail/icon-128.png',
+      'ai-gateway': 'https://ui.rohan.run.place/brand/assets/ai-gateway/icon-128.png',
+      'ai-gateway-ai-gateway': 'https://ui.rohan.run.place/brand/assets/ai-gateway/icon-128.png',
+      'mailpit': 'https://ui.rohan.run.place/brand/assets/mailpit/icon-128.png',
+      'mailpit-legacy-a1': 'https://ui.rohan.run.place/brand/assets/mailpit/icon-128.png',
+      'koel': 'https://ui.rohan.run.place/brand/assets/koel/icon-128.png',
     };
 
     function getServiceIconUrl(svc) {
       if (SVC_ICONS[svc]) return SVC_ICONS[svc];
-      if ((svc || '').startsWith('opencode')) return '/icons/opencode.png';
+      if ((svc || '').startsWith('opencode')) return 'https://ui.rohan.run.place/brand/assets/opencode/icon-128.png';
       if ((svc || '').startsWith('system-')) return '/icons/server-arm.svg';
       return '/favicon.svg';
     }
@@ -641,7 +642,7 @@
       document.getElementById('kpiGrid').innerHTML = `
         <div class="dbx-kpi">
           <div><div class="dbx-kpi-lbl">Discovered DBs</div><div class="dbx-kpi-val">${s.total_dbs ?? 0}</div><div class="dbx-kpi-sub">${esc(byEng)}</div></div>
-          <img src="/favicon.svg" width="28" height="28" alt="" />
+          <img src="https://ui.rohan.run.place/brand/assets/db/icon-128.png" width="28" height="28" alt="" />
         </div>
         <div class="dbx-kpi">
           <div><div class="dbx-kpi-lbl">Servers Online</div><div class="dbx-kpi-val">${s.nodes_online ?? 0} / ${s.nodes_total ?? 0}</div><div class="dbx-kpi-sub">a1 · micro-1 · micro-2</div></div>
@@ -649,11 +650,11 @@
         </div>
         <div class="dbx-kpi">
           <div><div class="dbx-kpi-lbl">Total Footprint</div><div class="dbx-kpi-val">${esc(s.total_human || '0 B')}</div><div class="dbx-kpi-sub">WAL/Sidecars: ${esc(s.wal_human || '0 B')}</div></div>
-          <img src="/icons/metrics.svg" width="28" height="28" alt="" />
+          <img src="https://ui.rohan.run.place/brand/assets/metrics/icon-128.png" width="28" height="28" alt="" />
         </div>
         <div class="dbx-kpi">
           <div><div class="dbx-kpi-lbl">Tables &amp; Keys</div><div class="dbx-kpi-val">${(s.total_objects ?? 0).toLocaleString()}</div><div class="dbx-kpi-sub">Indexed across live cluster</div></div>
-          <img src="/icons/internal.svg" width="28" height="28" alt="" />
+          <img src="https://ui.rohan.run.place/brand/assets/internal/icon-128.png" width="28" height="28" alt="" />
         </div>
       `;
     }
