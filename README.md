@@ -8,13 +8,14 @@ for the module-scope `page`/`backupPage`/`schemaFilter`/`browseState` that
 inline handlers assign). Rendered DOM/look identical; content tests pin
 extracted text + DOM ids vs legacy. Theme is set pre-paint by the verbatim legacy inline script in
 `index.html`; the run-ui CDN CSS/JS tags are the legacy ones, unchanged.
-`@firm/run-ui` is declared (`github:itsr04nx/run-ui#7e2c7bf`) with the Vite
-alias and tsconfig paths pointing at `node_modules/@firm/run-ui/src/index.ts`,
-but at that pin the package's `files` field excludes `src/` and no `prepare`
-script builds `dist/`, so the aliased file does not exist after install and
-`getTheme()` cannot be imported yet (see TODO in `src/main.tsx`). The package
-was not vendored; once run-ui ships `src/` or a built `dist/`, add the
-`getTheme()` import in `src/main.tsx`.
+`@firm/run-ui` is declared as
+`git+https://github.com/itsr04nx/run-ui.git#926b472` (v1.2.2, whose `files`
+includes `src/`; HTTPS so CI needs no SSH key) with the Vite alias and
+tsconfig paths pointing at `node_modules/@firm/run-ui/src/index.ts`.
+`src/main.tsx` imports `getTheme()` from `@firm/run-ui` and sets
+`data-theme`/`colorScheme` from it before render (same cookie >
+localStorage > prefers-color-scheme precedence as the pre-paint script).
+The package is not vendored.
 
 Init timing: the legacy script waited for `DOMContentLoaded`, which may
 already have fired when the React effect runs, so `src/legacy.ts` calls

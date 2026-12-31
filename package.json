@@ -15,7 +15,7 @@
     "test": "npm run build && node tests/content.test.mjs"
   },
   "dependencies": {
-    "@firm/run-ui": "github:itsr04nx/run-ui#7e2c7bf",
+    "@firm/run-ui": "git+https://github.com/itsr04nx/run-ui.git#926b472",
     "react": "^19.0.0",
     "react-dom": "^19.0.0"
   },
