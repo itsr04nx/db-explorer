@@ -1,0 +1,59 @@
+
+
+  <!-- Big Inspection Modal -->
+  <div class="rui-modal-backdrop" id="dbModalBackdrop" onclick="if(event.target===this) closeWorkbench()">
+    <div class="rui-modal dbx-modal-lg" role="dialog" aria-modal="true" aria-labelledby="wbTitle">
+      <div class="dbx-modal-head">
+        <div style="display:flex;align-items:center;gap:12px;min-width:0">
+          <img id="wbIcon" class="svc-icon" src="https://ui.rohan.run.place/brand/assets/db/icon-128.png" alt="" />
+          <div style="min-width:0">
+            <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap">
+              <strong id="wbTitle" style="font-size:15.5px">Database</strong>
+              <span id="wbBadges"></span>
+            </div>
+            <div class="mono" id="wbPath" style="font-size:11.5px;color:var(--rui-text-muted);margin-top:2px;word-break:break-all;cursor:pointer" onclick="copyText(this.textContent)"></div>
+          </div>
+        </div>
+        <div style="display:flex;align-items:center;gap:6px;flex-wrap:wrap">
+          <button class="btn-sm" id="tabBtn-overview" onclick="switchWbTab('overview')">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+            Files &amp; Health
+          </button>
+          <button class="btn-sm" id="tabBtn-objects" onclick="switchWbTab('objects')">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"/><line x1="3" y1="9" x2="21" y2="9"/><line x1="9" y1="21" x2="9" y2="9"/></svg>
+            Schema &amp; Data
+          </button>
+          <button class="btn-sm" id="tabBtn-console" onclick="switchWbTab('console')">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="4 17 10 11 4 5"/><line x1="12" y1="19" x2="20" y2="19"/></svg>
+            SQL / CLI Console
+          </button>
+          <button class="rui-icon-btn" onclick="closeWorkbench()" title="Close Modal (Esc)" aria-label="Close">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+          </button>
+        </div>
+      </div>
+      <div class="dbx-modal-body" id="wbBody"></div>
+    </div>
+  </div>
+
+  <div class="rui-modal-backdrop" id="backupModalBackdrop" onclick="if(event.target===this) closeBackupModal()">
+    <div class="rui-modal dbx-modal-lg" role="dialog" aria-modal="true" aria-labelledby="bkModalTitle">
+      <div class="dbx-modal-head">
+        <div style="min-width:0">
+          <strong id="bkModalTitle" style="font-size:15.5px">Backup Details</strong>
+          <div class="mono" id="bkModalSub" style="font-size:11.5px;color:var(--rui-text-muted);margin-top:2px;word-break:break-all"></div>
+        </div>
+        <div style="display:flex;align-items:center;gap:6px">
+          <button class="btn-sm btn-primary" id="bkVerifyModalBtn" style="display:none">Verify Integrity</button>
+          <button class="rui-icon-btn" onclick="closeBackupModal()" title="Close (Esc)" aria-label="Close">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+          </button>
+        </div>
+      </div>
+      <div class="dbx-modal-body" id="bkModalBody"></div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast"></div>
+
+  

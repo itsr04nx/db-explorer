@@ -40,6 +40,7 @@ PORT = int(os.getenv("DB_EXPLORER_PORT", "17174"))
 DATA_DIR = os.getenv("DB_EXPLORER_DATA_DIR", "/home/ubuntu/Workspace/db-explorer/data")
 EXPLORER_DB = os.path.join(DATA_DIR, "db_explorer.db")
 STATIC_DIR = os.path.join(os.path.dirname(os.path.abspath(__file__)), "static")
+DIST_DIR = os.path.join(os.path.dirname(os.path.abspath(__file__)), "dist")  # Vite build; served when present, legacy static/ is fallback/rollback
 TRUSTED_PEERS = {"127.0.0.1", "::1", "172.18.0.4", "172.30.0.2", "172.18.0.1", "172.30.0.1"}
 
 NODES = [
@@ -1934,11 +1935,25 @@ class Handler(BaseHTTPRequestHandler):
             return
 
         if path == "/":
-            idx = os.path.join(STATIC_DIR, "index.html")
+            dist_idx = os.path.join(DIST_DIR, "index.html")
+            idx = dist_idx if os.path.isfile(dist_idx) else os.path.join(STATIC_DIR, "index.html")
             if not os.path.isfile(idx):
                 self._send_bytes(500, b"Missing index.html", "text/plain")
                 return
             self._send_bytes(200, open(idx, "rb").read(), "text/html; charset=utf-8")
+            return
+
+        if path.startswith("/assets/"):
+            fname = os.path.basename(urllib.parse.unquote(path[len("/assets/"):]))
+            if not re.match(r"^[A-Za-z0-9_.-]+$", fname):
+                self._send_json(404, {"error": "Invalid asset"})
+                return
+            fpath = os.path.join(DIST_DIR, "assets", fname)
+            if not os.path.isfile(fpath):
+                self._send_json(404, {"error": "Asset not found"})
+                return
+            ctype = {".js": "text/javascript; charset=utf-8", ".css": "text/css; charset=utf-8", ".svg": "image/svg+xml", ".png": "image/png", ".woff2": "font/woff2"}.get(os.path.splitext(fname)[1].lower(), "application/octet-stream")
+            self._send_bytes(200, open(fpath, "rb").read(), ctype, {"Cache-Control": "public, max-age=31536000, immutable"})
             return
 
         auth = self._check_rbac()
